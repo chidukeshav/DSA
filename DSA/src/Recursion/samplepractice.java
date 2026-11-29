@@ -18,18 +18,18 @@ public class samplepractice {
 //		
 //	}
 	static void sum(int no) {
-		if(no==0) {
+		if(no==11) {
 			return;
 		}
-		if(no%2==0) {
+		if(no%2!=0) {
 			System.out.println(no);
 			
 		}
-		sum(no-1);
+		sum(no+1);
 		
 	}
 	public static void main(String[] args) {
-		sum(10);
+		sum(1);
 	}
 
 }
