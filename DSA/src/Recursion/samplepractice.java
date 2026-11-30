@@ -17,19 +17,25 @@ public class samplepractice {
 //		sum(no-1);
 //		
 //	}
-	static void sum(int no) {
-		if(no==11) {
-			return;
+//	static void sum(int no) {
+//		if(no==0) {
+//			return;
+//		}
+//		if(no%2!=0) {
+//			System.out.println(no);
+//			
+//		}
+//		sum(no-1);
+//		
+//	}
+	static int sum(int no) {
+		if(no==0) {
+			return 0;
 		}
-		if(no%2!=0) {
-			System.out.println(no);
-			
-		}
-		sum(no+1);
-		
+		return no+sum(no-1);
 	}
 	public static void main(String[] args) {
-		sum(1);
+		System.out.println(sum(6));
 	}
 
 }
