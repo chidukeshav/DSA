@@ -68,10 +68,10 @@ public class sda_string {
 	}
 	public static void main(String[] args) {
 		sda_string sd = new sda_string(4);
-		sd.insert(0, "josi");
+		sd.insert(0, "joshi");
 		sd.insert(1, "chidu");
 		sd.insert(2, "sharath");
-		sd.insert(3, "marati");
+		sd.insert(3, "marathi");
 		
 		sd.traversal();
 		sd.searchbyval("hbygy");
