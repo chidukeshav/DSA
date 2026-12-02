@@ -41,7 +41,7 @@ public class merge {
 	}
 
 	public static void main(String[] args) {
-		int[] a = { 7, 3, 9, 1, 2, 4, 5, 8 };
+		int[] a = { 7, 3, 9, 1, 2, 4,6, 5, 8 };
 		System.out.println(Arrays.toString(a));
 		divide(a, 0, a.length-1);
 		System.out.println(Arrays.toString(a));
