@@ -54,6 +54,7 @@ public class QueueStack {
 		qs.dequeue();
 		qs.enque(60);
 		qs.display();
+		qs.dequeue();
 
 	}
 
