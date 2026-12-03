@@ -51,6 +51,9 @@ public class QueueStack {
 		qs.display();
 		//qs.peek();
 		qs.dequeue();
+		qs.dequeue();
+		qs.enque(60);
+		qs.display();
 
 	}
 
