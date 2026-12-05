@@ -19,6 +19,7 @@ public class Student {
 	public String toString() {
 		return "Student [id=" + id + ", name=" + name + ", age=" + age + ", arr=" + Arrays.toString(arr) + "]";
 	}
+
 	public Student(int row, int column) {
 		try {
 			arr = new Student[row][column];
@@ -132,7 +133,7 @@ public class Student {
 		matrix.insert(1, 2, new Student(17, "sandya", 22));
 
 		matrix.insert(2, 0, new Student(18, "charishma", 20));
-		matrix.insert(2, 1, new Student(19, "sushma", 23));
+		matrix.insert(2, 1, new Student(19, "sushma", 27));
 		matrix.insert(2, 2, new Student(20, "kusuma", 21));
 
 		matrix.searchByValue(new Student(16, "nishmitha", 21));
