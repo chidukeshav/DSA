@@ -136,7 +136,7 @@ public class Student {
 		matrix.insert(2, 1, new Student(19, "sushma", 27));
 		matrix.insert(2, 2, new Student(20, "kusuma", 21));
 
-		matrix.searchByValue(new Student(18, "nishmitha", 29));
+		matrix.searchByValue(new Student(18, "nishmitha", 9));
 		matrix.searchByRowAndColumn(2, 1);
 		matrix.deleteByValue(new Student(14, "mahesh", 2));
 		matrix.deleteByRowAndColumn(1, 2);
