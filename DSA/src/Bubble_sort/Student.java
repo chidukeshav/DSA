@@ -128,7 +128,7 @@ public class Student {
 		matrix.insert(0, 1, new Student(13, "harish", 22));
 		matrix.insert(0, 2, new Student(14, "mahesh", 23));
 
-		matrix.insert(1, 0, new Student(15, "shubha", 20));
+		matrix.insert(1, 0, new Student(15, "shubha", 26));
 		matrix.insert(1, 1, new Student(16, "nishmitha", 21));
 		matrix.insert(1, 2, new Student(17, "sandya", 22));
 
