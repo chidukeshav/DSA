@@ -54,13 +54,23 @@ class SLL {
 
 	}
 
+	void tarversal() {
+		Node t = head;
+		System.out.println("Head");
+		while (t != null) {
+			System.out.println(t.data);
+			t = t.next;
+		}
+		System.out.println("tail");
+	}
+
 }
 
 public class SingleLinkedList {
 	public static void main(String[] args) {
-		SLL s=new SLL();
+		SLL s = new SLL();
 		s.create(20);
-		
+		s.insert(0, 10);
 
 	}
 
