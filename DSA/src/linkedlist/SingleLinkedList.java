@@ -71,6 +71,7 @@ public class SingleLinkedList {
 		SLL s = new SLL();
 		s.create(20);
 		s.insert(0, 10);
+		s.insert(3, 40);
 
 	}
 
