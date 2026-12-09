@@ -158,6 +158,8 @@ public class SingleLinkedList {
 		s.search(2);
 		s.delete(0);
 		s.tarversal();
+		s.reverse();
+		s.tarversal();
 
 	}
 
