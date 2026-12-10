@@ -101,6 +101,7 @@ public class CircularSingleLinkedList {
 		csll.createion(20);
 		csll.insert(0, 10);
 		csll.insert(1, 30);
+		csll.insert(3, 40);
 		csll.traversal();
 
 	}
