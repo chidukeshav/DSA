@@ -1,108 +1,110 @@
 package linkedlist;
 
-class node {
+class Tode {
 	int data;
-	node next;
+	Tode next;
 }
 
 class CSLL {
-	node head;
-	node tail;
+	Tode head;
+	Tode tail;
 	int size;
 
-	void createion(int v) {
-		node n = new node();
+	void create(int v) {
+		Tode n = new Tode();
 		n.data = v;
 		n.next = n;
 		head = tail = n;
 		size = 1;
 	}
 
-	// insertion
+	// Insertion
 	void insert(int loc, int v) {
 		if (head == null) {
-			createion(v);
+			create(v);
 			return;
-
 		}
-		node n = new node();
+
+		Tode n = new Tode();
 		n.data = v;
 
-		// insertion at first
+		// Insertion at first
 		if (loc == 0) {
 			n.next = head;
 			head = n;
 			tail.next = head;
-
 		}
 
-		// insertion at last
-		else if (loc == size) {
+		// Insertion at last
+		else if (loc >= size) {
 			n.next = head;
-			tail = tail.next = n;
-
+			tail.next = n;
+			tail = n;
 		}
 
-		// insertion at middle
+		// Insertion at middle
 		else {
-			node temp = head;
+			Tode temp = head;
+
 			for (int i = 0; i < loc - 1; i++) {
 				temp = temp.next;
 			}
 
 			n.next = temp.next;
 			temp.next = n;
-
 		}
 		size++;
-
 	}
 
-	void traversal() {
-		if (head == null) {
-			System.out.println("There is no values");
-			return;
+	void traverse() {
+		Tode t = head;
+		System.out.print("head --> ");
+//		 do{
+//			System.out.print(t.data + " -> ");
+//			t = t.next;
+//		}while (t != head);
 
-		}
-		node t = head;
-		System.out.print("head->");
-
-		do {
-			System.out.print(t.data + "-");
+		for (int i = 0; i < size; i++) {
+			System.out.print(t.data + " -> ");
 			t = t.next;
-
-		} while (t != head);
+		}
+		System.out.print("tail -> head \n");
 	}
 
+	// Search by value
 	void search(int v) {
 		if (head == null) {
-			System.out.println("there is no values");
+			System.out.println("There is no value");
 			return;
-
 		}
-		node t = head;
+
+		Tode t = head;
 		int i = 0;
+
 		do {
 			if (t.data == v) {
-				System.out.print("The value is in " + i + "place");
+				System.out.println("The value present in " + i + " loc");
 				return;
-
 			}
 			t = t.next;
 			i++;
 		} while (t != head);
+
+		System.out.println("The value not found");
 	}
 
 }
 
 public class CircularSingleLinkedList {
 	public static void main(String[] args) {
-		CSLL csll = new CSLL();
-		csll.createion(20);
-		csll.insert(0, 10);
-		csll.insert(1, 30);
-		csll.insert(2, 40);
-		csll.traversal();
+		CSLL s = new CSLL();
+		s.create(10);
+		s.insert(1, 20);
+		s.insert(0, 9);
+		s.insert(3, 40);
+		s.insert(2, 30);
+		s.traverse();
+		s.search(30);
 
 	}
 }
