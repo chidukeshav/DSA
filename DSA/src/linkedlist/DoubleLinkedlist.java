@@ -111,6 +111,48 @@ class DLL {
 
 		System.out.println("The value not found");
 	}
+	
+	
+	
+	//deletion
+	void delete(int loc) {
+		
+		if(head==tail) {
+			head=tail=null;
+			size=0;
+			return;
+		}
+		if(loc<0 || loc>=size) {
+			System.out.println("invalid index");
+			return;
+		}
+		
+		//deletion at first
+		if(loc==0) {
+			head=head.next;
+			head.prev=null;;
+			return;
+			
+		}
+		
+		//deletion at last
+		if(loc==size-1) {
+			tail=tail.prev;
+			tail.next=null;
+			size--;
+			return;
+		}
+		
+		//deleteion at specific loc
+		DLLNode temp=head;
+		for(int i=0;i<loc;i++) {
+			temp=temp.next;
+			
+		}
+		temp.prev.next=temp.next;
+		temp.next.prev=temp.prev;
+		size--;
+	}
 
 }
 
@@ -130,5 +172,58 @@ public class DoubleLinkedlist {
 		d.revtraverse();
 		d.middle();
 		d.search(20);
+		System.out.println("**********************");
+		d.delete(0);
+		d.traverse();
+		d.delete(3);
+		//d.search(50);
+		d.traverse();
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
 	}
 }
