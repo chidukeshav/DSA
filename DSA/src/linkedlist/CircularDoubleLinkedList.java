@@ -136,5 +136,12 @@ class CDLL {
 public class CircularDoubleLinkedList {
 	public static void main(String[] args) {
 		CDLL c = new CDLL();
+		c.create(20);
+		c.insert(0, 10);
+		c.insert(2, 30);
+		c.insert(3,40);
+		c.insert(4, 50);
+		c.traverse();
+		c.delete(2);
 	}
 }
