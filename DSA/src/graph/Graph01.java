@@ -36,12 +36,14 @@ class Graph{
 		
 		for(int row=0;row<a.length;row++) {
 			for(int col=0;col<a[row].length;col++) {
-				System.out.println(a[row][col]+" ");
+				System.out.print(a[row][col]+" ");
 			}
+			System.out.println();
 		}
+	}
 		
 		//get neighbours
-		List<Graph_node>getneighbours(Graph_node node){
+		List<Graph_node> getneighbours(Graph_node node){
 			List<Graph_node>neighnours=new ArrayList<Graph_node>();
 			
 			int row=node.index;
@@ -50,13 +52,13 @@ class Graph{
 					neighnours.add(list.get(col));
 				}
 			}
-			return;
+			return neighnours;
 		}
 	}
 	
 	
 	
-}
+
 public class Graph01 {
 	public static void main(String[] args) {
 		Graph_node A=new Graph_node(0, 'A');
@@ -67,7 +69,22 @@ public class Graph01 {
 		
 		List<Graph_node>list=Arrays.asList(A,B,C,D,E);
 		
-		Graph g=new Graph01()
+		Graph g=new Graph(list);
+		g.addPath(0, 1);
+		g.addPath(0, 2);
+		g.addPath(0, 3);
+		
+		g.addPath(1, 4);
+		g.addPath(2, 3);
+		g.addPath(3, 4);
+		g.display();
+		
+		//fetching
+		System.out.print("\n neighbours "+list.get(0).data+" is=>");
+		List<Graph_node>ne=g.getneighbours(list.get(0));
+		for(Graph_node x:ne) {
+			System.out.print(x.data+" ");
+		}
 	}
 
 }
